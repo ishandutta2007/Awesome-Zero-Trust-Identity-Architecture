@@ -1,6 +1,6 @@
 # Awesome-Zero-Trust-Identity-Architecture
 
-# Top Zero Trust Identity Architecture Ecosystem
+## Top Zero Trust Identity Architecture Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Identity Providers, Policy Engines & Self-Hosted Zero Trust Access Platforms*  
